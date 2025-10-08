@@ -1,0 +1,200 @@
+@font-face {
+    font-family:new ;
+    src: url(./index.html);
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: new;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+        
+
+#nav{
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    width: 100%;
+    height: 7%;
+    background-color: #454545;
+}
+
+#nav h4{
+    color: white;
+    font-size: 15px;
+    font-weight: 100;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#nav i{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+#center h1{
+    color: white;
+    font-size: 50px;
+}
+
+#center h3{
+    color: white;
+    margin-top: 10px;
+    font-size: 30px;
+    
+}
+
+#center{
+    width: 100%;
+    height: 80%;
+    text-align: center;
+    padding: 50px;
+    background-image: url(https://www.apple.com/v/home/ch/images/heroes/iphone-17-pro/hero_iphone_17_pro__bknyzxfk2agi_large_2x.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+#links button{
+    font-size: 20px;
+    border-radius: 40px;
+    border: none;
+    font-weight: 100;
+    padding: 10px 20px;
+    margin-right: 15px;
+    margin-top: 20px;
+    background-color: #0077ED;
+    color: white;
+}
+
+#center2{
+    height: 70%;
+    width: 100%;
+    background-color: #F5F5F7;
+    text-align: center;
+    background-image: url(https://www.apple.com/v/home/ch/images/heroes/iphone-air/hero_iphone_air__0gxyavihpiqu_medium_2x.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+#center2 h1{
+    color: black;
+    text-align: center;
+    font-size: 60px;
+    font-weight: 100;
+    padding-top: 40px;
+    padding-bottom: 15px;
+}
+
+#center2 p{
+    color: black;
+    text-align: center;
+}
+
+#links2 button{
+    font-size: 20px;
+    border-radius: 40px;
+    border: none;
+    font-weight: 100;
+    padding: 10px 20px;
+    margin-right: 15px;
+    margin-top: 20px;
+    background-color: #0077ED;
+    color: white;
+}
+
+#center3{
+    height: 110%;
+    width: 100%;
+    background-color: #F5F5F7;
+    text-align: center;
+    background-image: url(https://www.apple.com/v/home/ch/images/heroes/iphone-17/hero_iphone_17__c5vvimu9a20y_medium_2x.jpg);
+    background-size: cover;
+    background-position: top;
+}
+
+#center3 h1{
+    color: black;
+    text-align: center;
+    font-size: 60px;
+    font-weight: 100;
+}
+
+#center3 p{
+    color: black;
+    text-align: center;
+    font-size: 30px;
+}
+
+#links3 button{
+    font-size: 20px;
+    border-radius: 40px;
+    border: none;
+    font-weight: 100;
+    padding: 10px 20px;
+    margin-right: 15px;
+    margin-top: 20px;
+    background-color: #0077ED;
+    color: white;
+}
+
+#center4{
+    height: 100%;
+    width: 100%;
+    background-color: blueviolet;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-wrap: nowrap;
+
+}
+
+#center4 h1{
+    font-size: 40px;
+    font-weight: 550;
+    padding-top: 40px;
+}
+
+#center4 p{
+    font-size: 20px;
+}
+
+#center4 #a{
+    width: 580px;
+    height: 580px;
+    color: black;
+    background-color: red;
+    background-image: url(https://www.apple.com/v/home/ch/images/promos/icloud-plus/promo_icloud_plus__d4639vh3tz2a_medium_2x.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+#center4 #b{
+    width: 580px;
+    height: 580px;
+    color: #F5F5F7;
+    background-color: rgb(135, 10, 245);
+    background-image: url(https://www.apple.com/v/home/ch/images/promos/apple-games/promo_apple_games__bfy0db0xi602_medium_2x.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+#links4 button{
+    font-size: 15px;
+    border-radius: 40px;
+    border: none;
+    font-weight: 100;
+    padding: 10px 20px;
+    margin-right: 15px;
+    margin-top: 20px;
+    background-color: #0077ED;
+    color: white;
+}
